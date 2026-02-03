@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Manga Reader</title>
+  <style>
+    body {
+      background:#0f1115;
+      color:white;
+      font-family:sans-serif;
+      display:flex;
+      height:100vh;
+      align-items:center;
+      justify-content:center;
+      margin:0;
+    }
+
+    .box {
+      background:#161b24;
+      padding:56px;
+      border-radius:18px;
+      text-align:center;
+      width:420px;
+      max-width:92%;
+    }
+
+    h2 {
+      font-size:28px;
+      margin-bottom:10px;
+    }
+
+    button {
+      padding:22px 34px;
+      font-size:22px;
+      border:none;
+      border-radius:14px;
+      background:#2b6cff;
+      color:white;
+      cursor:pointer;
+      width:100%;
+      margin-top:18px;
+      font-weight:600;
+    }
+
+    button:hover {
+      background:#3c7bff;
+    }
+
+    .hint {
+      margin-top:24px;
+      font-size:16px;
+      color:#9aa4b2;
+      line-height:1.5;
+    }
+
+    code {
+      background:#0b0d12;
+      padding:5px 8px;
+      border-radius:8px;
+      color:#cfd6e6;
+      font-size:16px;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="box">
+  <h2>Welcome</h2>
+
+  <button onclick="guestLogin()">Login as Guest</button>
+
+  <div class="hint">
+    If it doesn’t work, use username <code>guest</code><br>
+    and password <code>1234</code>
+  </div>
+</div>
+
+<form id="f" method="POST" action="http://mc.terohost.in:26351/login" style="display:none;">
+  <input name="email" value="guest@gmail.com">
+  <input name="password" value="1234">
+</form>
+
+<script>
+function guestLogin() {
+  document.getElementById("f").submit();
+}
+</script>
+
+</body>
+</html>
